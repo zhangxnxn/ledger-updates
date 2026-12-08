@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "apkUrl": "https://raw.githubusercontent.com/zhangxnxn/ledger-updates/main/ledger.apk",
-  "notes": "微信红包按收入入账，同一笔扣款不再记两次。"
+  "notes": "领取的微信红包记为收入。同一笔金额不会再多出一条扣款。"
 }
