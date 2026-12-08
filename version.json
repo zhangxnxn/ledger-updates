@@ -1,6 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "apkUrl": "https://raw.githubusercontent.com/zhangxnxn/ledger-updates/main/ledger.apk",
-  "notes": "领取的微信红包记为收入。同一笔金额不会再多出一条扣款。"
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/zhangxnxn/ledger-updates@main/ledger.apk",
+  "sha256": "fe927b3fdb37192f3f69726f2202ef186d49042fe36e45a9b90266a36de51775",
+  "notes": "修复检查更新时服务器没有响应。红包仍记为收入。"
 }
