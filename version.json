@@ -1,0 +1,6 @@
+{
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://raw.githubusercontent.com/zhangxnxn/ledger-updates/main/ledger.apk",
+  "notes": "微信红包按收入入账，同一笔扣款不再记两次。"
+}
