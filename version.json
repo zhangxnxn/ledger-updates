@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.12",
+  "versionCode": 14,
+  "versionName": "1.0.13",
   "apkUrl": "https://raw.githubusercontent.com/zhangxnxn/ledger-updates/main/ledger.apk",
-  "sha256": "bebb023dff3db9056d3a4437637e661e14074d8f66298fb3be0be1e3a1cf4412",
-  "notes": "全新浅蓝白界面，适配状态栏与挖孔屏，优化大字体和键盘布局。新增页面切换、金额输入、保存反馈与统计图动效。新安装为空账本，升级保留原有账单，请直接覆盖安装。"
+  "sha256": "bdb5fa1b6a0389465c0ce84c801984f6733f88e549ed97254a58713da65483cf",
+  "notes": "晴屿首页、底部记账面板与保存撤销。自动按银行和尾号识别账户，默认账户只需选择来源和账户。修复余额覆盖、退款关联和金额输入问题。请直接覆盖安装，保留已有账本。"
 }
