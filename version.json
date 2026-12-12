@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.10",
+  "versionCode": 12,
+  "versionName": "1.0.11",
   "apkUrl": "https://raw.githubusercontent.com/zhangxnxn/ledger-updates/main/ledger.apk",
-  "sha256": "aaa73e99089e18c0e63224c363cb2277ed884de5fbfd822acb473b13c44e00f0",
-  "notes": "检查更新会看所有地址里最高的版本，不再被旧缓存当成已是最新。"
+  "sha256": "32dda340ef14cb4a81e8b3baa020d87e386d2ccb9850581c901cc991606e0e80",
+  "notes": "修复红包误删、重复记账、失败交易误记和编辑闪退。新安装为空账本，升级保留旧账。新增回收站、加密备份与自动更新。请直接覆盖安装，不要卸载旧版。"
 }
