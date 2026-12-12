@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
+  "versionCode": 13,
+  "versionName": "1.0.12",
   "apkUrl": "https://raw.githubusercontent.com/zhangxnxn/ledger-updates/main/ledger.apk",
-  "sha256": "32dda340ef14cb4a81e8b3baa020d87e386d2ccb9850581c901cc991606e0e80",
-  "notes": "修复红包误删、重复记账、失败交易误记和编辑闪退。新安装为空账本，升级保留旧账。新增回收站、加密备份与自动更新。请直接覆盖安装，不要卸载旧版。"
+  "sha256": "bebb023dff3db9056d3a4437637e661e14074d8f66298fb3be0be1e3a1cf4412",
+  "notes": "全新浅蓝白界面，适配状态栏与挖孔屏，优化大字体和键盘布局。新增页面切换、金额输入、保存反馈与统计图动效。新安装为空账本，升级保留原有账单，请直接覆盖安装。"
 }
