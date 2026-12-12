@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
+  "versionCode": 16,
+  "versionName": "1.0.15",
   "apkUrl": "https://raw.githubusercontent.com/zhangxnxn/ledger-updates/main/ledger.apk",
-  "sha256": "c16f128796ce76350ef3cc89b12c9397c803bb25ab142c81d36ab02e83117f66",
-  "notes": "支持编辑账户类型、名称和余额，校准余额不计入收支。分类可删除，已有账单或预算可先迁移。更新账户图标、净资产卡和首页层次。请直接覆盖安装。"
+  "sha256": "9ea24b4060476c1b5c57fcd0a6ea41dabbfb71ab95c236d8c22e6ec8d38de452",
+  "notes": "统一晴屿界面和动效。流水支持展开筛选并查看收支汇总，统计、预算和账单详情突出关键金额。我的页面集中展示账户、分类和预算入口，优化小屏和大字体。直接覆盖安装保留账本。"
 }
