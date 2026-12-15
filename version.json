@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.15",
+  "versionCode": 17,
+  "versionName": "1.0.16",
   "apkUrl": "https://raw.githubusercontent.com/zhangxnxn/ledger-updates/main/ledger.apk",
-  "sha256": "9ea24b4060476c1b5c57fcd0a6ea41dabbfb71ab95c236d8c22e6ec8d38de452",
-  "notes": "统一晴屿界面和动效。流水支持展开筛选并查看收支汇总，统计、预算和账单详情突出关键金额。我的页面集中展示账户、分类和预算入口，优化小屏和大字体。直接覆盖安装保留账本。"
+  "sha256": "659d6447b07fd2e40dba6a3740533889ca430d3b0b93ae6277c5d85ca54c8f32",
+  "notes": "修复部分微信扣款、转账和红包结果页漏记，显示辅助服务连接状态。记一笔顶部可选昨天、日历和时间，支持跨月补记。请检查“我的”中自动记账总开关，先确认模式请查看收件箱。直接覆盖安装保留账本。"
 }
