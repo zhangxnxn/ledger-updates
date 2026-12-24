@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.16",
+  "versionCode": 18,
+  "versionName": "1.0.17",
   "apkUrl": "https://raw.githubusercontent.com/zhangxnxn/ledger-updates/main/ledger.apk",
-  "sha256": "659d6447b07fd2e40dba6a3740533889ca430d3b0b93ae6277c5d85ca54c8f32",
-  "notes": "修复部分微信扣款、转账和红包结果页漏记，显示辅助服务连接状态。记一笔顶部可选昨天、日历和时间，支持跨月补记。请检查“我的”中自动记账总开关，先确认模式请查看收件箱。直接覆盖安装保留账本。"
+  "sha256": "29bfe7b9cb036d6e74ce671f67720696682b47f2fca21c5945749d673fc1358a",
+  "notes": "自动记账会写入分类，并记下这笔钱具体花在什么上，例如外卖、咖啡、打车、转给谁。打开自动记账后直接入账。请直接覆盖安装，账本会保留。"
 }
